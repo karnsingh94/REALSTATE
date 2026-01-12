@@ -124,7 +124,7 @@ export const service = [
   {
     icon: MdNoteAlt,
     title: "Sell your home",
-    desc: "We sell your home at the best market price",
+    desc: "We sell your home at the best market pric",
   },
   {
     icon: FaHome,
